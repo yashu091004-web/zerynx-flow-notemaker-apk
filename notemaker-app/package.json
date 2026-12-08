@@ -1,0 +1,35 @@
+{
+  "name": "notemaker-app",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^3.1.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "expo": "~58.1.1",
+    "expo-audio": "^58.0.12",
+    "expo-document-picker": "~58.0.5",
+    "expo-file-system": "~58.0.16",
+    "expo-keep-awake": "^58.0.4",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-url-polyfill": "^4.0.0",
+    "react-native-web": "^0.21.4"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "node --import ../notemaker-service/node_modules/tsx/dist/esm/index.mjs --test test/*.test.ts",
+    "lint": "expo lint"
+  },
+  "private": true
+}

@@ -1,0 +1,18 @@
+# Secrets: never upload (the Gemini key lives only in Railway variables)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Installed packages and build output
+node_modules/
+dist/
+.expo/
+web-build/
+
+# Local test files and data
+test-media/
+data/
+*.log
