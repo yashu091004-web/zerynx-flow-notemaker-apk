@@ -1,0 +1,10 @@
+# Never upload secrets: the keys are set as Railway variables instead
+.env
+.env.*
+!.env.example
+# Railway installs and builds these itself
+node_modules/
+dist/
+# Local jobs and recordings
+data/
+*.log
